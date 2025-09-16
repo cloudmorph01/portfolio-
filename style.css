@@ -1,0 +1,114 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* ===== Header ===== */
+header {
+  background: rgb(81, 40, 81);          /* ✅ First wala color wapas */
+  color: white;
+  display: flex;
+  justify-content: space-between; /* name center + nav right */
+  align-items: center;
+  padding: 20px 40px;
+  flex-wrap: wrap;
+}
+
+/* Title center block */
+.title-center {
+  flex: 1;
+  text-align: center;
+}
+.title-center h1 {
+  font-size: 2.5rem;
+}
+.title-center p {
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* Navigation right */
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.nav-right a:hover {
+  color: #ffccff;               /* light magenta hover */
+}
+
+/* ===== Section Styling ===== */
+section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: rgb(81, 40, 81);
+}
+section p {
+  font-size: 1.1rem;
+}
+
+/* Skills bullet points */
+#skills ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#skills li {
+  margin-bottom: 8px;
+}
+
+/* Projects bullet points */
+#projects ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#projects li {
+  margin-bottom: 8px;
+}
+
+/* Contact link */
+#contact a {
+  color: rgb(51, 12, 111);
+  text-decoration: none;
+  font-weight: bold;
+}
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .nav-right {
+    margin-top: 15px;
+  }
+}
